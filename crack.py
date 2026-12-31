@@ -1,7 +1,7 @@
 import random 
 import os
 
-width = os.get_terminal_size().columns
+width = os.get_terminal_size().columns // 2
 rows = 200
 
 egg = [[0] * width for y in range(rows)]
@@ -46,7 +46,6 @@ def crack():
 
 crack()
 for row in egg:
-    print("".join(str(n) for n in row))
+    print("".join(2 * str(n) for n in row))
 
 
-#needs fixing, they go upwards almost always, sometimes very boring and one time got one num everywhere
